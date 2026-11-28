@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+student_model_outputs/
+executed_student_dropout.ipynb
+*.joblib
+*.pkl
